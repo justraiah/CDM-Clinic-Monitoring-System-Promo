@@ -1,0 +1,702 @@
+body{
+    background:#f8f9fa;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+.hero{
+
+    min-height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #f8f9fa 0%,
+        #ffffff 100%
+    );
+
+}
+
+.hero h1{
+
+    color:#0d6efd;
+
+}
+
+.hero p{
+
+    line-height:1.8;
+
+}
+
+.hero-image{
+
+    max-width:90%;
+
+    transition:.4s;
+
+}
+
+.hero-image:hover{
+
+    transform:scale(1.03);
+
+}
+.hero-highlights{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-top:40px;
+
+}
+
+.highlight-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:#eef6ff;
+
+    color:#0d6efd;
+
+    padding:12px 22px;
+
+    border-radius:999px;
+
+    font-weight:600;
+
+    border:1px solid rgba(13,110,253,.15);
+
+}
+
+.highlight-item i{
+
+    font-size:1.1rem;
+
+}
+
+.btn{
+
+    border-radius:12px;
+
+    padding:14px 28px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.btn-outline-success:hover{
+
+    transform:translateY(-3px);
+
+}
+html{
+    scroll-behavior: smooth;
+}
+
+/* Prevent fixed navbar from covering section titles */
+section{
+    scroll-margin-top: 100px;
+}
+
+/* NAVBAR */
+
+/* NAVBAR */
+
+.navbar{
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(14px);
+
+    transition:all .35s ease;
+
+}
+
+.navbar.scrolled{
+
+    background:#ffffff;
+
+    box-shadow:0 8px 30px rgba(0,0,0,.08);
+
+}
+
+.navbar-brand{
+
+    font-size:1.8rem;
+
+    font-weight:700;
+
+    color:#0d6efd !important;
+
+}
+
+.nav-link{
+
+    font-weight:500;
+
+    margin-left:18px;
+
+    color:#374151 !important;
+
+    transition:.25s;
+
+}
+
+.nav-link:hover{
+
+    color:#0d6efd !important;
+
+}
+section{
+
+    padding:110px 0;
+
+}
+
+section h2{
+
+    margin-bottom:18px;
+
+}
+
+section p{
+
+    line-height:1.8;
+
+}
+#about{
+
+    padding-top:100px;
+
+    padding-bottom:100px;
+
+}
+
+#about h2{
+
+    color:#0d6efd;
+
+}
+
+#about p{
+
+    line-height:1.9;
+
+}
+#features{
+
+    background:#f8f9fa;
+
+    padding-top:100px;
+
+    padding-bottom:100px;
+
+}
+
+#features h2{
+
+    color:#0d6efd;
+
+}
+
+.feature-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    height:100%;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.feature-card h4{
+
+    color:#198754;
+
+    margin-bottom:20px;
+
+}
+
+.feature-card p{
+
+    color:#6c757d;
+
+    line-height:1.8;
+
+}
+/* WORKFLOW */
+
+#workflow{
+
+    padding:100px 0;
+
+    background:white;
+
+}
+
+#workflow h2{
+
+    color:#0d6efd;
+
+}
+
+.workflow-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.workflow-number{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    background:#0d6efd;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:1.5rem;
+
+    font-weight:bold;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+}
+
+.workflow-card h4{
+
+    color:#198754;
+
+    margin-bottom:20px;
+
+}
+
+.workflow-card p{
+
+    color:#6c757d;
+
+    line-height:1.8;
+
+}
+/* SCREENSHOTS */
+
+#screenshots{
+
+    background:#f8f9fa;
+
+    padding-top:100px;
+    padding-bottom:100px;
+
+}
+
+#screenshots h2{
+
+    color:#0d6efd;
+
+}
+
+.screenshot-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.screenshot-card img{
+
+    width:100%;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.screenshot-card h5{
+
+    margin:25px;
+
+    color:#198754;
+
+}
+
+.screenshot-card p{
+
+    margin:0 25px 25px;
+
+    color:#6c757d;
+
+}
+.browser-bar{
+
+    height:38px;
+
+    background:#f3f4f6;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 15px;
+
+    border-bottom:1px solid #e5e7eb;
+
+}
+
+.browser-dot{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    margin-right:8px;
+
+}
+
+.red{
+
+    background:#ff5f57;
+
+}
+
+.yellow{
+
+    background:#febc2e;
+
+}
+
+.green{
+
+    background:#28c840;
+
+}
+/* ===========================
+   Technology Stack
+=========================== */
+
+.tech-section{
+    padding:90px 0;
+    background:#f8fafc;
+}
+
+.tech-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.tech-card{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    text-align:center;
+}
+
+.tech-card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+    font-size:1.25rem;
+}
+
+.tech-card p{
+    color:#555;
+    line-height:1.7;
+}
+/* OBJECTIVES */
+
+#objectives{
+
+    padding:100px 0;
+
+}
+
+#objectives h2{
+
+    color:#0d6efd;
+
+}
+
+.objective-card{
+
+    background:#f8fafc;
+
+    border-left:6px solid #198754;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    height:100%;
+
+    transition:.3s;
+
+}
+
+.objective-card h5{
+
+    color:#0d6efd;
+
+    font-size:2rem;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+.objective-card p{
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+/* MOBILE */
+
+#mobile-app{
+
+    background:#f8fafc;
+
+    padding:100px 0;
+
+}
+
+#mobile-app h2{
+
+    color:#0d6efd;
+
+}
+
+.mobile-preview{
+
+    max-width:320px;
+
+    transition:.3s;
+
+}
+
+.mobile-preview:hover{
+
+    transform:scale(1.03);
+
+}
+/* TEAM */
+
+#team{
+
+    padding:100px 0;
+
+}
+
+.team-card{
+
+    background:#f8fafc;
+
+    border-radius:18px;
+
+    padding:40px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.team-photo{
+
+    width:170px;
+
+    height:170px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:6px solid #0d6efd;
+
+}
+/* FUTURE */
+
+#future{
+
+    padding:100px 0;
+
+}
+
+.future-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    height:100%;
+
+    transition:.3s;
+
+}
+
+.future-card h4{
+
+    color:#0d6efd;
+
+    margin-bottom:20px;
+
+}
+/* ===================================
+   SHARED CARD HOVER EFFECTS
+=================================== */
+
+.feature-card,
+.workflow-card,
+.screenshot-card,
+.tech-card,
+.objective-card,
+.team-card,
+.future-card{
+
+    transition:.35s;
+
+}
+
+.feature-card:hover,
+.workflow-card:hover,
+.screenshot-card:hover,
+.tech-card:hover,
+.objective-card:hover,
+.team-card:hover,
+.future-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.12);
+
+}
+/* FOOTER */
+
+.footer{
+
+    background:#1f2937;
+
+    color:#f8fafc;
+
+    padding:70px 0 25px;
+
+}
+
+.footer h4,
+.footer h5{
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+.footer p{
+
+    color:#d1d5db;
+
+    line-height:1.8;
+
+}
+
+.footer-links{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.footer-links li{
+
+    margin-bottom:10px;
+
+}
+
+.footer-links a{
+
+    color:#d1d5db;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:#0d6efd;
+
+}
+
+.footer hr{
+
+    border-color:rgba(255,255,255,.15);
+
+    margin:40px 0 20px;
+
+}
+
+.footer small{
+
+    color:#9ca3af;
+
+}
