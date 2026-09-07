@@ -860,7 +860,7 @@ padding:30px;
 }
 
 .mobile-carousel-control {
-    width: 15%;
+    width: 10%;
 }
 
 .mobile-carousel-control .carousel-control-prev-icon,
@@ -876,4 +876,23 @@ padding:30px;
     height: 8px;
     border-radius: 50%;
     background-color: #167c80;
+}
+.mobile-app-screenshot {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+#mobile-app {
+    overflow-x: hidden;
+}
+
+#mobile-app .carousel {
+    max-width: 100%;
+}
+
+#mobile-app .carousel-inner {
+    width: 100%;
+    overflow: hidden;
 }
