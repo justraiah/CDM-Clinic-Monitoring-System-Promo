@@ -1,1801 +1,383 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b25">
+  <meta name="description" content="The Colegio de Montalban Clinic Monitoring System — connected patient records, IoT vital-sign monitoring, and intelligent alerts.">
+  <title>CDM Clinic | Connected Campus Healthcare</title>
 
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
-    <title>Clinic Monitoring System</title>
-
-    <!-- Bootstrap -->
-
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-
-    <!-- Bootstrap Icons -->
-
-    <link
-        rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-    <!-- Custom CSS -->
-
-    <link
-        rel="stylesheet"
-        href="css/style.css">
-
-    <link
-rel="stylesheet"
-href="https://unpkg.com/aos@2.3.4/dist/aos.css">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <!-- NAVBAR -->
+  <div class="announcement-bar">
+    <span class="status-dot"></span>
+    <span>COLEGIO DE MONTALBAN</span>
+    <span class="announcement-divider">/</span>
+    <span>Connected campus healthcare ecosystem</span>
+  </div>
 
-<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
-
+  <nav class="navbar navbar-expand-lg site-nav sticky-top" id="siteNav">
     <div class="container">
-
-        <a
-            class="navbar-brand fw-bold text-primary"
-            href="#">
-
-            Clinic Monitoring System
-
-        </a>
-
-        <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav">
-
-            <span class="navbar-toggler-icon"></span>
-
-        </button>
-
-        <div
-            class="collapse navbar-collapse"
-            id="navbarNav">
-
-            <ul class="navbar-nav ms-auto">
-
-                <li class="nav-item">
-
-                    <a class="nav-link" href="#about">
-
-                        About
-
-                    </a>
-
-                </li>
-
-                <li class="nav-item">
-
-                    <a class="nav-link" href="#features">
-
-                        Features
-
-                    </a>
-
-                </li>
-
-                <li class="nav-item">
-
-                    <a class="nav-link" href="#screenshots">
-
-                        Screenshots
-
-                    </a>
-
-                </li>
-
-                <li class="nav-item">
-
-                    <a class="nav-link" href="#contact">
-
-                        Contact
-
-                    </a>
-
-                </li>
-
-            </ul>
-
-        </div>
-
+      <a class="navbar-brand brand-lockup" href="#top" aria-label="CDM Clinic home">
+        <span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span>
+        <span class="brand-copy"><strong>CDM <em>CLINIC</em></strong><small>MONITORING SYSTEM</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#ecosystem">Ecosystem</a></li>
+          <li class="nav-item"><a class="nav-link" href="#capabilities">Capabilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="#platform">Platform</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mobile">OneServe</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">The Team</a></li>
+          <li class="nav-item ms-lg-3"><a class="nav-cta" href="#contact">Project details <i class="bi bi-arrow-up-right"></i></a></li>
+        </ul>
+      </div>
     </div>
-
-</nav>
-
-<!-- HERO -->
-
-<section class="hero d-flex align-items-center">
-
-    <div class="container">
-
-        <div class="row align-items-center">
-
-            <div class="col-lg-6" data-aos="fade-up">
-
-                <span class="badge bg-success mb-3 fs-6">
-                    IoT-Based Healthcare Solution
-                </span>
-
-                <h1 class="display-3 fw-bold text-primary">
-
-                    Clinic Monitoring System
-
-                </h1>
-
-                <p class="lead mt-4">
-
-                    An IoT-Based Patient Vital Signs Monitoring and Intelligent Alert System
-                    developed for the Colegio de Montalban Clinic.
-
-                </p>
-
-                <p class="text-secondary">
-
-                    Monitor student health in real-time, generate automated alerts,
-                    manage electronic medical records, and improve clinic response
-                    through intelligent healthcare technology.
-
-                </p>
-
-                <div class="mt-4">
-
-                    <a href="#features"
-                       class="btn btn-primary btn-lg me-2">
-
-                        Discover
-
-                    </a>
-
-                    <a href="#about"
-                       class="btn btn-outline-success btn-lg">
-
-                        Learn More
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="col-lg-6 text-center" data-aos="fade-zoom-in">
-
-                <img
-                    src="images/hero.png"
-                    class="img-fluid"
-                    alt="Hero">
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- ABOUT -->
-
-<section id="about" class="py-5 bg-white">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <h2 class="fw-bold">
-                About the System
-            </h2>
-
-            <p class="text-secondary">
-                Modernizing clinic operations through IoT-enabled healthcare technology.
-            </p>
-
-        </div>
-
-        <div class="row g-4 align-items-center">
-
-            <div class="col-lg-6">
-
-                <div class="about-card" data-aos="fade-up">
-
-                    <h3 class="fw-bold mb-3">
-                        Smarter Healthcare Monitoring
-                    </h3>
-
-                    <p>
-                        The Clinic Monitoring System is an IoT-Based Patient Vital Signs Monitoring and Intelligent Alert System developed for the Colegio de Montalban Clinic.
-                    </p>
-
-                    <p>
-                        It combines Internet of Things (IoT) technology, electronic medical records, automated health alerts, and real-time patient monitoring into one centralized platform.
-                    </p>
-
-                    <p>
-                        Using the ESP32 microcontroller together with the MAX30102 pulse oximeter sensor, clinic personnel can monitor student vital signs, detect abnormal readings, and provide faster healthcare interventions.
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="col-lg-6">
-
-                <div class="about-highlights" data-aos="zoom-in">
-
-                    <div class="highlight-box">
-
-                        ❤️
-
-                        <h5>Real-Time Monitoring</h5>
-
-                        <p>Continuous heart rate and oxygen saturation tracking.</p>
-
-                    </div>
-
-                    <div class="highlight-box">
-
-                        🔔
-
-                        <h5>Automated Alerts</h5>
-
-                        <p>Immediate notification for abnormal patient readings.</p>
-
-                    </div>
-
-                    <div class="highlight-box">
-
-                        📄
-
-                        <h5>Digital Records</h5>
-
-                        <p>Centralized electronic medical records management.</p>
-
-                    </div>
-
-                    <div class="highlight-box">
-
-                        🌐
-
-                        <h5>IoT Integration</h5>
-
-                        <p>ESP32 and MAX30102 powered healthcare solution.</p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- FEATURES -->
-
-<section id="features" class="py-5">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <h2 class="fw-bold text-primary">
-
-                Key Features
-
-            </h2>
-
-            <p class="text-secondary">
-
-                Designed to improve clinic efficiency through intelligent healthcare technology.
-
-            </p>
-
-        </div>
-
-        <div class="row g-4">
-
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card shadow-sm border-0 h-100" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <h4>
-                             <i class="bi bi-heart-pulse-fill text-danger me-2"></i>
-                             Vital Signs Monitoring
-                        </h4>
-
-                        <p class="text-secondary">
-
-                            Monitor heart rate and blood oxygen saturation (SpO₂) in real time using the ESP32 microcontroller integrated with the MAX30102 pulse oximeter sensor.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card shadow-sm border-0 h-100" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <h4>
-                            <i class="bi bi-file-earmark-medical-fill text-success me-2"></i>
-                            Electronic Medical Records
-                        </h4>
-
-                        <p class="text-secondary">
-
-                            Securely store, organize, and retrieve student medical records, consultation history, and patient information through a centralized digital database.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card shadow-sm border-0 h-100"data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <h4>
-                            <i class="bi bi-bell-fill text-warning me-2"></i>
-                            Automated Alert System
-                        </h4>
-
-                        <p class="text-secondary">
-
-                            Automatically detect abnormal vital sign readings and immediately notify clinic personnel for faster medical response.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card shadow-sm border-0 h-100" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <h4>
-                            <i class="bi bi-bar-chart-fill text-primary me-2"></i>
-                            Reports & Analytics
-                        </h4>
-
-                        <p class="text-secondary">
-
-                            Generate healthcare summaries, consultation reports, and visual analytics to assist clinic personnel in monitoring patient conditions.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card shadow-sm border-0 h-100" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <h4>
-                            <i class="bi bi-cpu-fill text-info me-2"></i>
-                            IoT Integration
-                        </h4>
-
-                        <p class="text-secondary">
-
-                            Collect live patient data through IoT devices, allowing continuous monitoring and real-time synchronization with the clinic system.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card shadow-sm border-0 h-100" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <h4>
-                            <i class="bi bi-shield-lock-fill text-secondary me-2"></i>
-                            Secure Information
-                        </h4>
-
-                        <p class="text-secondary">
-
-                            Protect confidential medical records using centralized digital storage, organized access, and secure record management.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- WORKFLOW -->
-
-<section id="workflow" class="py-5 bg-light">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <h2 class="fw-bold text-primary">
-
-                System Workflow
-
-            </h2>
-
-            <p class="text-secondary">
-
-                The Clinic Monitoring System follows a simple yet intelligent healthcare workflow.
-
-            </p>
-
-        </div>
-
-        <div class="row g-4">
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="fade-up">
-
-                    <div class="card-body">
-
-                        <div class="display-6 text-primary mb-3">
-
-                            ①
-
-                        </div>
-
-                        <h4>IoT Sensor</h4>
-
-                            <div class="fs-1 text-primary mb-3">
-                                <i class="bi bi-cpu-fill"></i>
-                            </div>
-
-                        <p class="text-secondary">
-
-                            The MAX30102 pulse oximeter sensor connected to the ESP32 measures the student's heart rate and blood oxygen saturation (SpO₂) in real time.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="fade-up">
-
-                    <div class="card-body">
-
-                        <div class="display-6 text-primary mb-3">
-
-                            ②
-
-                        </div>
-
-                        <h4>
-
-                            Data Transmission
-
-                        </h4>
-                        <div class="fs-1 text-success mb-3">
-                            <i class="bi bi-wifi"></i>
-                        </div>
-
-                        <p class="text-secondary">
-
-                            Sensor readings are transmitted wirelessly through the ESP32's Wi-Fi connection to the Clinic Monitoring System for immediate processing.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="fade-up">
-
-                    <div class="card-body">
-
-                        <div class="display-6 text-primary mb-3">
-
-                            ③
-
-                        </div>
-
-                        <h4>
-
-                            Intelligent Processing
-
-                        </h4>
-                            <div class="fs-1 text-warning mb-3">
-                                    <i class="bi bi-gear-fill"></i>
-                            </div>
-
-                        <p class="text-secondary">
-
-                            The system evaluates incoming vital signs, stores them in the electronic medical record database, and automatically generates alerts whenever abnormal readings are detected.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="fade-up">
-
-                    <div class="card-body">
-
-                        <div class="display-6 text-primary mb-3">
-
-                            ④
-
-                        </div>
-
-                        <h4>
-
-                            Healthcare Monitoring
-
-                        </h4>
-                            <div class="fs-1 text-danger mb-3">
-                                <i class="bi bi-heart-pulse-fill"></i>
-                            </div>
-
-                        <p class="text-secondary">
-
-                            Clinic personnel can access patient records, review consultation history, monitor live vital signs, and respond immediately to abnormal conditions.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- SCREENSHOTS -->
-
-<section id="screenshots" class="py-5">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <h2 class="fw-bold text-primary">
-
-                System Preview
-
-            </h2>
-
-            <p class="text-secondary">
-
-                Explore the user interface of the Clinic Monitoring System.
-
-            </p>
-
-        </div>
-
-        <div class="row g-4">
-
-            <!-- Dashboard -->
-
-            <div class="col-lg-6">
-
-                <div class="card shadow-sm border-0 h-100" data-aos="fade-up">
-
-                    <div class="card-header bg-light">
-
-                        🔴 🟡 🟢
-
-                    </div>
-                        <a href="images/dashboard.png" target="_blank">
-                    <img
-                        src="images/dashboard.png"
-                        class="card-img-top"
-                        alt="Dashboard">
-
-                    <div class="card-body">
-                    </a>
-                        <h5>
-
-                            Dashboard
-
-                        </h5>
-
-                        <p class="text-secondary">
-
-                            View clinic statistics, alerts, and recent activities.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Vital Signs -->
-
-            <div class="col-lg-6">
-
-                <div class="card shadow-sm border-0 h-100" data-aos="fade-up">
-
-                    <div class="card-header bg-light">
-
-                        🔴 🟡 🟢
-
-                    </div>
-
-                    <a href="images/vitals.png" target="_blank">
-                        <img
-                            src="images/vitals.png"
-                            class="card-img-top"
-                            alt="Vital Signs">
-                    </a>
-
-                    <div class="card-body">
-
-                        <h5>
-
-                            Vital Signs
-
-                        </h5>
-
-                        <p class="text-secondary">
-
-                            Monitor heart rate and oxygen saturation.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Alerts -->
-
-            <div class="col-lg-6">
-
-                <div class="card shadow-sm border-0 h-100" data-aos="fade-up">
-
-                    <div class="card-header bg-light">
-
-                        🔴 🟡 🟢
-
-                    </div>
-
-                    <a href="images/alerts.png" target="_blank">
-                        <img
-                            src="images/alerts.png"
-                            class="card-img-top"
-                            alt="Alerts">
-                    </a>
-
-                    <div class="card-body">
-
-                        <h5>
-
-                            Alert Management
-
-                        </h5>
-
-                        <p class="text-secondary">
-
-                            Automatically generated alerts.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Reports -->
-
-            <div class="col-lg-6">
-
-                <div class="card shadow-sm border-0 h-100" data-aos="fade-up">
-
-                    <div class="card-header bg-light">
-
-                        🔴 🟡 🟢
-
-                    </div>
-
-                    <a href="images/reports.png" target="_blank">
-                        <img
-                            src="images/reports.png"
-                            class="card-img-top"
-                            alt="Reports">
-                    </a>
-
-                    <div class="card-body">
-
-                        <h5>
-
-                            Reports
-
-                        </h5>
-
-                        <p class="text-secondary">
-
-                            Generate printable reports.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- TECHNOLOGY STACK -->
-
-<section id="tech" class="py-5 bg-light">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <h2 class="fw-bold text-primary">
-
-                Technology Stack
-
-            </h2>
-
-            <p class="text-secondary">
-
-                Built using modern web technologies, IoT hardware, and database solutions.
-
-            </p>
-
-        </div>
-
-        <div class="row g-4">
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <div class="tech-icon">🌐</div>
-
-                        <h5>ASP.NET Core</h5>
-
-                        <p class="text-secondary">
-
-                            Backend framework responsible for handling business logic, authentication, and communication between the web application and database.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <div class="tech-icon">🗂️</div>
-
-                        <h5>Entity Framework Core</h5>
-
-                        <p class="text-secondary">
-
-                            Object-Relational Mapper (ORM) used to simplify database operations and efficiently manage application data.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <div class="tech-icon">🗄️</div>
-
-                        <h5>SQL Server</h5>
-
-                        <p class="text-secondary">
-
-                            Centralized database used to securely store medical records, consultation history, alerts, and patient vital signs.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <div class="tech-icon">🅱️</div>
-
-                        <h5>Bootstrap 5</h5>
-
-                        <p class="text-secondary">
-
-                            Responsive frontend framework that ensures compatibility across desktop, tablet, and mobile devices.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <div class="tech-icon">📡</div>
-
-                        <h5>ESP32</h5>
-
-                        <p class="text-secondary">
-
-                            Wi-Fi-enabled microcontroller responsible for collecting sensor readings and transmitting patient vital signs to the monitoring system in real time.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <div class="tech-icon">❤️</div>
-
-                        <h5>MAX30102</h5>
-
-                        <p class="text-secondary">
-
-                            Pulse oximeter sensor that measures heart rate and blood oxygen saturation (SpO₂).
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card h-100 shadow-sm border-0 text-center" data-aos="zoom-in">
-
-                    <div class="card-body">
-
-                        <div class="tech-icon">💻</div>
-
-                        <h5>Git & GitHub</h5>
-
-                        <p class="text-secondary">
-
-                            Used for version control, collaboration, and source code management throughout the development process.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- OBJECTIVES -->
-
-<section id="objectives" class="py-5 bg-light">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <h2 class="fw-bold text-primary">
-
-                Research Objectives
-
-            </h2>
-
-            <p class="text-secondary">
-
-                The project was developed to address the following objectives.
-
-            </p>
-
-        </div>
-
-        <div class="row g-4">
-
-            <div class="col-md-6">
-
-                <div class="objective-card" data-aos="fade-up">
-
-                    <div class="card-body">
-
-                        <h3 class="text-primary fw-bold">
-
-                            01
-
-                        </h3>
-
-                        <p>
-
-                            Develop an IoT-based patient vital signs monitoring system
-                            capable of acquiring heart rate and oxygen saturation
-                            in real time.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6">
-
-                <div class="objective-card" data-aos="fade-up">
-
-                    <div class="card-body">
-
-                        <h3 class="text-primary fw-bold">
-
-                            02
-
-                        </h3>
-
-                        <p>
-
-                            Provide centralized electronic medical records for efficient
-                            patient information management.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6">
-
-                <div class="objective-card" data-aos="fade-up">
-
-                    <div class="card-body">
-
-                        <h3 class="text-primary fw-bold">
-
-                            03
-
-                        </h3>
-
-                        <p>
-
-                            Automatically detect abnormal vital signs and generate alerts to assist clinic personnel in providing timely healthcare intervention.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-md-6">
-
-                <div class="objective-card" data-aos="fade-up">
-
-                    <div class="card-body">
-
-                        <h3 class="text-primary fw-bold">
-
-                            04
-
-                        </h3>
-
-                        <p>
-
-                            Improve healthcare monitoring and reporting through a
-                            centralized web-based clinic management system.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- MOBILE APP -->
-
-<section id="mobile-app" class="py-5">
-
-    <div class="container">
-
+  </nav>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-one"></div>
+      <div class="hero-orb hero-orb-two"></div>
+      <div class="container hero-content">
         <div class="row align-items-center g-5">
-
-            <div class="col-lg-6">
-
-                <div data-aos="fade-up">
-
-                    <span class="badge bg-primary-subtle text-primary mb-3 px-3 py-2">
-                        📱 Student Mobile Application
-                    </span>
-
-                    <h2 class="fw-bold text-primary">
-                        Your Clinic Information, Anywhere
-                    </h2>
-
-                    <p class="lead">
-                        Access your personal clinic information through the
-                        Colegio de Montalban student mobile application.
-                    </p>
-
-                    <p class="text-secondary">
-                        The mobile application provides students with a convenient
-                        way to securely access their medical records and recorded
-                        vital signs directly from their smartphones.
-                    </p>
-
-                    <div class="row g-3 mt-3">
-
-                        <div class="col-sm-6">
-
-                            <div class="d-flex align-items-start gap-3">
-
-                                <div class="text-primary fs-4">
-                                    🩺
-                                </div>
-
-                                <div>
-                                    <h6 class="fw-bold mb-1">
-                                        Medical Records
-                                    </h6>
-
-                                    <p class="small text-secondary mb-0">
-                                        View your available clinic medical
-                                        information in one place.
-                                    </p>
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="col-sm-6">
-
-                            <div class="d-flex align-items-start gap-3">
-
-                                <div class="text-primary fs-4">
-                                    ❤️
-                                </div>
-
-                                <div>
-                                    <h6 class="fw-bold mb-1">
-                                        Vital Signs
-                                    </h6>
-
-                                    <p class="small text-secondary mb-0">
-                                        Review your recorded health measurements
-                                        and vital signs.
-                                    </p>
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
+          <div class="col-lg-6">
+            <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> A smarter approach to campus healthcare</div>
+            <h1>Care that’s<br><span>connected.</span><br>Clinics that move forward.</h1>
+            <p class="hero-lead">A connected healthcare ecosystem that brings patient information, vital-sign monitoring, and clinic workflows into one smarter experience.</p>
+            <div class="hero-actions">
+              <a class="btn-primary-custom" href="#ecosystem">Explore the ecosystem <i class="bi bi-arrow-down-right"></i></a>
+              <a class="btn-quiet" href="#platform">See the platform <i class="bi bi-play-circle"></i></a>
             </div>
-
-
-            <div class="col-lg-6 text-center">
-
-                <div data-aos="zoom-in">
-                     <div id="mobileAppCarousel" class="carousel slide" data-bs-ride="false">
-
-                        <div class="carousel-inner">
-
-                            <!-- DASHBOARD -->
-                            <div class="carousel-item active">
-                                <img
-                                    src="images/mobile-dashboard.png"
-                                    class="img-fluid mobile-app-screenshot"
-                                    alt="Student Mobile Application Dashboard">
-
-                                <p class="fw-semibold text-secondary mt-3 mb-0">
-                                    Student Clinic Dashboard
-                                </p>
-                            </div>
-
-                            <!-- MEDICAL RECORDS -->
-                            <div class="carousel-item">
-                                <img
-                                    src="images/mobile-medicalrecords.png"
-                                    class="img-fluid mobile-app-screenshot"
-                                    alt="Student Mobile Application Medical Records">
-
-                                <p class="fw-semibold text-secondary mt-3 mb-0">
-                                    Medical Records
-                                </p>
-                            </div>
-
-                            <!-- VITAL SIGNS -->
-                            <div class="carousel-item">
-                                <img
-                                    src="images/mobile-vitalsign.png"
-                                    class="img-fluid mobile-app-screenshot"
-                                    alt="Student Mobile Application Vital Signs">
-
-                                <p class="fw-semibold text-secondary mt-3 mb-0">
-                                    Vital Signs
-                                </p>
-                            </div>
-
-                            <!-- DENTAL RECORDS -->
-                            <div class="carousel-item">
-                                <img
-                                    src="images/mobile-dentalrecord.png"
-                                    class="img-fluid mobile-app-screenshot"
-                                    alt="Student Mobile Application Dental Records">
-
-                                <p class="fw-semibold text-secondary mt-3 mb-0">
-                                    Dental Records
-                                </p>
-                            </div>
-
-                            <!-- REFERRALS -->
-                            <div class="carousel-item">
-                                <img
-                                    src="images/mobile-referral.png"
-                                    class="img-fluid mobile-app-screenshot"
-                                    alt="Student Mobile Application Referrals">
-
-                                <p class="fw-semibold text-secondary mt-3 mb-0">
-                                    Referrals
-                                </p>
-                            </div>
-
-                        </div>
-
-                        <!-- PREVIOUS -->
-                        <button
-                            class="carousel-control-prev mobile-carousel-control"
-                            type="button"
-                            data-bs-target="#mobileAppCarousel"
-                            data-bs-slide="prev">
-
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-
-                        <!-- NEXT -->
-                        <button
-                            class="carousel-control-next mobile-carousel-control"
-                            type="button"
-                            data-bs-target="#mobileAppCarousel"
-                            data-bs-slide="next">
-
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-
-                        <!-- INDICATORS -->
-                        <div class="carousel-indicators position-static mt-3">
-
-                            <button
-                                type="button"
-                                data-bs-target="#mobileAppCarousel"
-                                data-bs-slide-to="0"
-                                class="active"
-                                aria-current="true"
-                                aria-label="Student Clinic Dashboard">
-                            </button>
-
-                            <button
-                                type="button"
-                                data-bs-target="#mobileAppCarousel"
-                                data-bs-slide-to="1"
-                                aria-label="Medical Records">
-                            </button>
-
-                            <button
-                                type="button"
-                                data-bs-target="#mobileAppCarousel"
-                                data-bs-slide-to="2"
-                                aria-label="Vital Signs">
-                            </button>
-
-                            <button
-                                type="button"
-                                data-bs-target="#mobileAppCarousel"
-                                data-bs-slide-to="3"
-                                aria-label="Dental Records">
-                            </button>
-
-                            <button
-                                type="button"
-                                data-bs-target="#mobileAppCarousel"
-                                data-bs-slide-to="4"
-                                aria-label="Referrals">
-                            </button>
-
-                        </div>
-
-                    </div>
-                </div>
-
+            <div class="hero-footnote"><i class="bi bi-shield-check"></i><span>Developed for the Colegio de Montalban Clinic</span></div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual">
+              <div class="visual-glow"></div>
+              <div class="hero-image-frame">
+                <div class="frame-topbar"><span></span><span></span><span></span><b>CDM CLINIC / OVERVIEW</b><i class="bi bi-three-dots"></i></div>
+                <img src="images/hero.png" alt="Clinic Monitoring System visual" class="hero-image">
+              </div>
+              <div class="floating-chip chip-monitor"><span class="chip-icon"><i class="bi bi-heart-pulse"></i></span><span><b>Vital monitoring</b><small>IoT-enabled workflow</small></span></div>
+              <div class="floating-chip chip-record"><span class="chip-icon chip-icon-green"><i class="bi bi-folder2-open"></i></span><span><b>Digital records</b><small>Centralized patient data</small></span></div>
+              <div class="visual-caption"><span class="caption-index">01</span><span>TECHNOLOGY WITH A HUMAN PURPOSE</span><span class="caption-rule"></span></div>
             </div>
+          </div>
+        </div>
+        <div class="hero-bottomline"><span>DESIGNED FOR CAMPUS HEALTHCARE</span><span>MONITOR · MANAGE · RESPOND</span></div>
+      </div>
+    </section>
 
+    <section class="intro-strip">
+      <div class="container">
+        <div class="intro-strip-inner">
+          <span class="intro-label">THE BIG PICTURE</span>
+          <p>More than a monitoring tool. <strong>A connected experience for students and clinic personnel.</strong></p>
+          <a href="#ecosystem" aria-label="Learn about the ecosystem"><i class="bi bi-arrow-down-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space ecosystem-section" id="ecosystem">
+      <div class="container">
+        <div class="section-heading row align-items-end g-4">
+          <div class="col-lg-7">
+            <div class="eyebrow"><span class="eyebrow-line"></span> ONE CONNECTED ECOSYSTEM</div>
+            <h2>Two experiences.<br><span>One better-connected clinic.</span></h2>
+          </div>
+          <div class="col-lg-5"><p class="section-intro">The clinic team and the student community interact with healthcare in different ways. The ecosystem is designed to support both sides.</p></div>
         </div>
 
-    </div>
-
-</section>
-
-<!-- TEAM -->
-
-<section id="team" class="py-5 bg-white">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <h2 class="fw-bold text-primary">
-
-                Meet the Researchers
-
-            </h2>
-
-            <p class="text-secondary">
-
-                Developed by Bachelor of Science in Information Technology students of Colegio de Montalban.
-
-            </p>
-
-        </div>
-
-        <div class="row g-4">
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="team-card" data-aos="zoom-in-up">
-
-                    <div class="card-body">
-
-                        <img src="images/jp.png"
-                             class="rounded-circle mb-3"
-                             width="140"
-                             height="140"
-                             style="object-fit:cover;">
-
-                        <h5>John Paul C. Santos</h5>
-
-                        <span class="badge bg-primary mb-3">
-
-                            Lead Developer
-
-                        </span>
-
-                        <p class="text-secondary">
-
-                            Responsible for system analysis, backend development, IoT integration, database implementation, and overall software architecture.
-
-                        </p>
-
-                    </div>
-
+        <div class="ecosystem-grid">
+          <article class="ecosystem-card ecosystem-dark">
+            <div class="ecosystem-card-top"><span class="product-tag"><i class="bi bi-hospital"></i> CLINIC PERSONNEL</span><span class="card-number">01 / 02</span></div>
+            <div class="ecosystem-copy">
+              <h3>Clinic Monitoring<br>System</h3>
+              <p>A web-based workspace for managing patient information, medical records, consultations, vital signs, and alerts.</p>
+              <a href="#platform" class="text-link text-link-light">Explore the CMS <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+            <div class="ecosystem-art cms-art">
+              <div class="mini-window">
+                <div class="mini-window-head"><span></span><span></span><span></span><small>CLINIC DASHBOARD</small></div>
+                <div class="mini-window-body">
+                  <div class="mini-sidebar"><i class="bi bi-grid-fill"></i><i class="bi bi-people"></i><i class="bi bi-heart-pulse"></i><i class="bi bi-bell"></i></div>
+                  <div class="mini-dashboard">
+                    <div class="mini-title"></div>
+                    <div class="mini-stat-row"><span></span><span></span><span></span></div>
+                    <div class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                    <div class="mini-list"><span></span><span></span><span></span></div>
+                  </div>
                 </div>
-
+              </div>
+              <div class="art-orbit"></div>
             </div>
+          </article>
 
-            <div class="col-md-6 col-lg-3">
-
-                <div class="team-card" data-aos="zoom-in-up">
-
-                    <div class="card-body">
-
-                        <img src="images/vherl.png"
-                             class="rounded-circle mb-3"
-                             width="140"
-                             height="140"
-                             style="object-fit:cover;">
-
-                        <h5>Vherlie S. Inojales</h5>
-
-                        <span class="badge bg-success mb-3">
-
-                            Project Leader
-
-                        </span>
-
-                        <p class="text-secondary">
-
-                            Led project coordination, documentation, requirements gathering, testing, and overall project management.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
+          <article class="ecosystem-card ecosystem-light">
+            <div class="ecosystem-card-top"><span class="product-tag"><i class="bi bi-phone"></i> STUDENTS</span><span class="card-number">02 / 02</span></div>
+            <div class="ecosystem-copy">
+              <h3>OneServe<br>Student App</h3>
+              <p>A working student-facing experience that brings available clinic information and personal health records closer to students.</p>
+              <a href="#mobile" class="text-link">Explore the mobile experience <i class="bi bi-arrow-up-right"></i></a>
             </div>
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="team-card" data-aos="zoom-in-up">
-
-                    <div class="card-body">
-
-                        <img src="images/justine.png"
-                             class="rounded-circle mb-3"
-                             width="140"
-                             height="140"
-                             style="object-fit:cover;">
-
-                        <h5>Justine Hernandez</h5>
-
-                        <span class="badge bg-secondary mb-3">
-
-                            Researcher
-
-                        </span>
-
-                        <p class="text-secondary">
-
-                            Assisted in system documentation, requirements gathering, software validation, and research development.
-                        </p>
-
-                    </div>
-
-                </div>
-
+            <div class="ecosystem-art app-art">
+              <div class="phone phone-back"><div class="phone-notch"></div><img src="images/mobile-medicalrecords.png" alt="OneServe medical records screen"></div>
+              <div class="phone phone-front"><div class="phone-notch"></div><img src="images/mobile-dashboard.png" alt="OneServe student dashboard screen"></div>
+              <div class="phone-shadow"></div>
             </div>
-
-            <div class="col-md-6 col-lg-3">
-
-                <div class="team-card" data-aos="zoom-in-up">
-
-                    <div class="card-body">
-
-                        <img src="images/ronel.png"
-                             class="rounded-circle mb-3"
-                             width="140"
-                             height="140"
-                             style="object-fit:cover;">
-
-                        <h5>Ronel Raya</h5>
-
-                        <span class="badge bg-secondary mb-3">
-
-                            Researcher
-
-                        </span>
-
-                        <p class="text-secondary">
-
-                            Assisted in documentation, quality assurance, software testing, and project evaluation.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+          </article>
         </div>
+        <div class="ecosystem-note"><i class="bi bi-info-circle"></i><span>The Clinic Monitoring System supports clinic operations; OneServe provides the student-facing mobile experience.</span></div>
+      </div>
+    </section>
 
-    </div>
-
-</section>
-<!-- FUTURE -->
-
-<section id="future" class="py-5 bg-light">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <h2 class="fw-bold text-primary">
-
-                Future Enhancements
-
-            </h2>
-
-            <p class="text-secondary">
-
-                Planned improvements for future versions of the system.
-
-            </p>
-
+    <section class="capabilities-section section-space" id="capabilities">
+      <div class="container">
+        <div class="section-heading centered-heading">
+          <div class="eyebrow"><span class="eyebrow-line"></span> BUILT AROUND THE WORK</div>
+          <h2>Purposeful tools for<br><span>every step of care.</span></h2>
+          <p>From a patient’s first visit to reviewing health information, the CMS brings essential clinic workflows together.</p>
         </div>
+        <div class="capability-grid">
+          <article class="capability-card capability-featured">
+            <div class="capability-icon"><i class="bi bi-activity"></i></div><span class="capability-index">01</span>
+            <h3>Vital-sign monitoring</h3><p>Record and monitor key vital signs, with IoT-assisted readings through the ESP32 and MAX30102 sensor setup.</p>
+            <div class="capability-bottom"><span>MEASURE & MONITOR</span><i class="bi bi-arrow-up-right"></i></div>
+          </article>
+          <article class="capability-card">
+            <div class="capability-icon icon-blue"><i class="bi bi-person-vcard"></i></div><span class="capability-index">02</span>
+            <h3>Patient records</h3><p>Keep patient information and medical history organized in a centralized system.</p>
+            <div class="capability-bottom"><span>ORGANIZE INFORMATION</span><i class="bi bi-arrow-up-right"></i></div>
+          </article>
+          <article class="capability-card">
+            <div class="capability-icon icon-orange"><i class="bi bi-bell"></i></div><span class="capability-index">03</span>
+            <h3>Intelligent alerts</h3><p>Surface abnormal vital-sign readings so clinic personnel can review and respond.</p>
+            <div class="capability-bottom"><span>SUPPORT RESPONSE</span><i class="bi bi-arrow-up-right"></i></div>
+          </article>
+          <article class="capability-card">
+            <div class="capability-icon icon-violet"><i class="bi bi-clipboard2-pulse"></i></div><span class="capability-index">04</span>
+            <h3>Clinical workflow</h3><p>Support consultation documentation, reassessment, and access to patient history.</p>
+            <div class="capability-bottom"><span>SUPPORT CARE</span><i class="bi bi-arrow-up-right"></i></div>
+          </article>
+          <article class="capability-card">
+            <div class="capability-icon icon-teal"><i class="bi bi-bar-chart-line"></i></div><span class="capability-index">05</span>
+            <h3>Reports & insights</h3><p>Review clinic activity and generate reports to support operational visibility.</p>
+            <div class="capability-bottom"><span>REVIEW & UNDERSTAND</span><i class="bi bi-arrow-up-right"></i></div>
+          </article>
+          <article class="capability-card">
+            <div class="capability-icon icon-dark"><i class="bi bi-diagram-3"></i></div><span class="capability-index">06</span>
+            <h3>Connected technology</h3><p>Bring web application, database, and IoT components together in one system.</p>
+            <div class="capability-bottom"><span>CONNECT THE SYSTEM</span><i class="bi bi-arrow-up-right"></i></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <div class="row g-4">
+    <section class="workflow-section section-space">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> FROM SENSOR TO SCREEN</div>
+            <h2>Information moves.<br><span>Care moves forward.</span></h2>
+            <p class="workflow-lead">The IoT-assisted workflow connects sensor readings with the clinic’s digital monitoring process.</p>
+            <div class="workflow-foot"><i class="bi bi-cpu"></i><span>ESP32 + MAX30102<br><small>IoT hardware components</small></span></div>
+          </div>
+          <div class="col-lg-7">
+            <div class="workflow-steps">
+              <div class="workflow-step"><span class="step-no">01</span><div class="step-icon"><i class="bi bi-heart-pulse"></i></div><div><h3>Capture</h3><p>The sensor setup collects supported vital-sign measurements.</p></div><span class="step-arrow"><i class="bi bi-arrow-down"></i></span></div>
+              <div class="workflow-step"><span class="step-no">02</span><div class="step-icon"><i class="bi bi-wifi"></i></div><div><h3>Transmit</h3><p>The ESP32 sends readings to the clinic system over Wi-Fi.</p></div><span class="step-arrow"><i class="bi bi-arrow-down"></i></span></div>
+              <div class="workflow-step"><span class="step-no">03</span><div class="step-icon"><i class="bi bi-cpu"></i></div><div><h3>Evaluate & record</h3><p>The system processes readings and stores vital-sign records.</p></div><span class="step-arrow"><i class="bi bi-arrow-down"></i></span></div>
+              <div class="workflow-step workflow-step-last"><span class="step-no">04</span><div class="step-icon"><i class="bi bi-clipboard2-check"></i></div><div><h3>Review & respond</h3><p>Clinic personnel review patient information and system alerts.</p></div><span class="step-check"><i class="bi bi-check2"></i></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="col-lg-4">
+    <section class="platform-section section-space" id="platform">
+      <div class="container">
+        <div class="section-heading row align-items-end g-4">
+          <div class="col-lg-7">
+            <div class="eyebrow"><span class="eyebrow-line"></span> INSIDE THE CMS</div>
+            <h2>A closer look at<br><span>the clinic workspace.</span></h2>
+          </div>
+          <div class="col-lg-5"><p class="section-intro">A preview of the actual Clinic Monitoring System interface and its core modules.</p></div>
+        </div>
+        <div class="platform-showcase">
+          <div class="platform-browser">
+            <div class="browser-bar"><div class="browser-dots"><i></i><i></i><i></i></div><div class="browser-address"><i class="bi bi-lock-fill"></i> cdm-clinic / clinic workspace</div><div class="browser-menu"><i class="bi bi-three-dots"></i></div></div>
+            <a href="images/dashboard.png" target="_blank" rel="noopener"><img src="images/dashboard.png" alt="Clinic Monitoring System dashboard screenshot" class="platform-main-image"></a>
+          </div>
+          <div class="platform-caption"><div><span class="caption-kicker">THE CLINIC DASHBOARD</span><h3>One workspace for the clinic team.</h3></div><p>Explore the actual interface. Select any module preview below to view it in full size.</p></div>
+          <div class="module-gallery">
+            <a class="module-tile" href="images/vitals.png" target="_blank" rel="noopener"><img src="images/vitals.png" alt="Vital signs module screenshot"><span><b>Vital signs</b><small>Patient measurements</small><i class="bi bi-arrow-up-right"></i></span></a>
+            <a class="module-tile" href="images/alerts.png" target="_blank" rel="noopener"><img src="images/alerts.png" alt="Alert management screenshot"><span><b>Alert management</b><small>Review system alerts</small><i class="bi bi-arrow-up-right"></i></span></a>
+            <a class="module-tile" href="images/reports.png" target="_blank" rel="noopener"><img src="images/reports.png" alt="Reports module screenshot"><span><b>Reports</b><small>Clinic reporting</small><i class="bi bi-arrow-up-right"></i></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                <div class="future-card" data-aos="flip-up">
-
-                    <div class="card-body">
-
-                        <div class="future-icon">
-
-                            📱
-
-                        </div>
-
-                        <h5 class="mt-3">
-
-                            Mobile Application
-
-                        </h5>
-
-                        <p class="text-secondary">
-
-                            Develop a dedicated Android application for real-time monitoring, notifications, and remote access to student healthcare information.
-                        </p>
-
-                    </div>
-
+    <section class="oneserve-section section-space" id="mobile">
+      <div class="container">
+        <div class="oneserve-panel">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+              <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> THE STUDENT EXPERIENCE</div>
+              <div class="oneserve-brand"><span class="oneserve-mark"><i class="bi bi-phone"></i></span> OneServe <small>STUDENT PLATFORM</small></div>
+              <h2>Healthcare information,<br><span>closer to students.</span></h2>
+              <p>OneServe includes the working student-facing CMS module, giving students a mobile way to access available clinic information and personal health records.</p>
+              <a href="https://cdm-oneserve-student-portal.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="oneserve-access-link"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                  Access OneServe Student Portal
+                </a>
+              <ul class="oneserve-list">
+                <li><i class="bi bi-check-circle-fill"></i> Medical record access</li>
+                <li><i class="bi bi-check-circle-fill"></i> Recorded vital signs</li>
+                <li><i class="bi bi-check-circle-fill"></i> Dental record information</li>
+                <li><i class="bi bi-check-circle-fill"></i> Referral information</li>
+              </ul>
+              <div class="oneserve-disclaimer"><i class="bi bi-link-45deg"></i> A student-facing module within the OneServe platform.</div>
+            </div>
+            <div class="col-lg-7">
+              <div id="oneServeCarousel" class="carousel slide oneserve-carousel" data-bs-interval="false">
+                <div class="carousel-inner">
+                  <div class="carousel-item active"><div class="phone-stage"><div class="phone-device"><div class="phone-camera"></div><img src="images/mobile-dashboard.png" alt="OneServe student dashboard screenshot"></div></div><div class="phone-label"><span>01</span> STUDENT DASHBOARD</div></div>
+                  <div class="carousel-item"><div class="phone-stage"><div class="phone-device"><div class="phone-camera"></div><img src="images/mobile-medicalrecords.png" alt="OneServe medical records screenshot"></div></div><div class="phone-label"><span>02</span> MEDICAL RECORDS</div></div>
+                  <div class="carousel-item"><div class="phone-stage"><div class="phone-device"><div class="phone-camera"></div><img src="images/mobile-vitalsign.png" alt="OneServe vital signs screenshot"></div></div><div class="phone-label"><span>03</span> VITAL SIGNS</div></div>
+                  <div class="carousel-item"><div class="phone-stage"><div class="phone-device"><div class="phone-camera"></div><img src="images/mobile-dentalrecord.png" alt="OneServe dental records screenshot"></div></div><div class="phone-label"><span>04</span> DENTAL RECORDS</div></div>
+                  <div class="carousel-item"><div class="phone-stage"><div class="phone-device"><div class="phone-camera"></div><img src="images/mobile-referral.png" alt="OneServe referrals screenshot"></div></div><div class="phone-label"><span>05</span> REFERRALS</div></div>
                 </div>
-
+                <div class="oneserve-controls"><button type="button" data-bs-target="#oneServeCarousel" data-bs-slide="prev" aria-label="Previous screenshot"><i class="bi bi-arrow-left"></i></button><div class="carousel-indicators"><button type="button" data-bs-target="#oneServeCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Dashboard"></button><button type="button" data-bs-target="#oneServeCarousel" data-bs-slide-to="1" aria-label="Medical records"></button><button type="button" data-bs-target="#oneServeCarousel" data-bs-slide-to="2" aria-label="Vital signs"></button><button type="button" data-bs-target="#oneServeCarousel" data-bs-slide-to="3" aria-label="Dental records"></button><button type="button" data-bs-target="#oneServeCarousel" data-bs-slide-to="4" aria-label="Referrals"></button></div><button type="button" data-bs-target="#oneServeCarousel" data-bs-slide="next" aria-label="Next screenshot"><i class="bi bi-arrow-right"></i></button></div>
+              </div>
             </div>
-
-            <div class="col-lg-4">
-
-                <div class="future-card" data-aos="flip-up">
-
-                    <div class="card-body">
-
-                        <div class="future-icon">
-
-                            ☁️
-
-                        </div>
-
-                        <h5 class="mt-3">
-
-                            Cloud Synchronization
-
-                        </h5>
-
-                        <p class="text-secondary">
-
-                            Integrate cloud-based services to securely synchronize electronic medical records, consultation history, and system backups.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="col-lg-4">
-
-                <div class="future-card" data-aos="flip-up">
-
-                    <div class="card-body">
-
-                        <div class="future-icon">
-
-                            🤖
-
-                        </div>
-
-                        <h5 class="mt-3">
-
-                            AI Health Analytics
-
-                        </h5>
-
-                        <p class="text-secondary">
-
-                            Utilize machine learning algorithms to identify health trends, predict risks, and assist clinic personnel in making data-driven healthcare decisions.   
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+          </div>
         </div>
+      </div>
+    </section>
 
-    </div>
-
-</section>
-<!-- CONTACT -->
-
-<section id="contact" class="py-5">
-
-    <div class="container">
-
-        <div class="text-center mb-5">
-
-            <h2 class="fw-bold text-primary">
-
-                Get in Touch
-
-            </h2>
-
-            <p class="text-secondary">
-
-                Have questions about the Clinic Monitoring System?
-                Feel free to contact the research team.
-
-            </p>
-
+    <section class="technology-section section-space">
+      <div class="container">
+        <div class="section-heading centered-heading">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE TECHNOLOGY</div>
+          <h2>Built with practical<br><span>technology that connects.</span></h2>
+          <p>A combination of web application technologies, database tools, and IoT hardware powers the system.</p>
         </div>
-
-        <div class="row justify-content-center">
-
-            <div class="col-lg-8">
-
-                <div class="card shadow-sm border-0" data-aos="fade-up">
-
-                    <div class="card-body p-5">
-
-                        <div class="mb-4">
-
-                            <h5>📍 Institution</h5>
-
-                            <p class="text-secondary mb-0">
-
-                                Colegio de Montalban<br>
-                                Rodriguez, Rizal, Philippines
-
-                            </p>
-
-                        </div>
-
-                        <div class="mb-4">
-
-                            <h5>📧 Email</h5>
-
-                            <p class="text-secondary mb-0">
-
-                                clinicmonitoringsystem_example@gmail.com
-
-                            </p>
-
-                        </div>
-
-                        <div class="mb-4">
-
-                            <h5>🎓 Program</h5>
-
-                            <p class="text-secondary mb-0">
-
-                                Bachelor of Science in Information Technology
-
-                            </p>
-
-                        </div>
-
-                        <div>
-
-                            <h5>📅 Academic Year</h5>
-
-                            <p class="text-secondary mb-0">
-
-                                2025–2026
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+        <div class="technology-list">
+          <div class="technology-item"><span class="tech-symbol"><i class="bi bi-code-slash"></i></span><div><b>ASP.NET Core</b><small>Web application framework</small></div><span class="tech-category">APPLICATION</span></div>
+          <div class="technology-item"><span class="tech-symbol"><i class="bi bi-database"></i></span><div><b>SQL Server</b><small>Relational database</small></div><span class="tech-category">DATA</span></div>
+          <div class="technology-item"><span class="tech-symbol"><i class="bi bi-diagram-3"></i></span><div><b>Entity Framework Core</b><small>Object-relational mapping</small></div><span class="tech-category">DATA ACCESS</span></div>
+          <div class="technology-item"><span class="tech-symbol"><i class="bi bi-cpu"></i></span><div><b>ESP32 + MAX30102</b><small>IoT microcontroller and pulse oximeter sensor</small></div><span class="tech-category">HARDWARE</span></div>
+          <div class="technology-item"><span class="tech-symbol"><i class="bi bi-bootstrap"></i></span><div><b>Bootstrap 5</b><small>Responsive interface framework</small></div><span class="tech-category">INTERFACE</span></div>
         </div>
+      </div>
+    </section>
 
-    </div>
-
-</section>
-<!-- FOOTER -->
-
-<footer class="bg-dark text-light py-5">
-
-    <div class="container">
-
-        <div class="row">
-
-            <div class="col-lg-4 mb-4">
-
-                <h4>
-
-                    Clinic Monitoring System
-
-                </h4>
-
-                <p class="text-light-emphasis">
-
-                    An IoT-Based Patient Vital Signs Monitoring and Intelligent Alert System developed for the Colegio de Montalban Clinic.
-
-                </p>
-
-            </div>
-
-            <div class="col-lg-4 mb-4">
-
-                <h5>
-
-                    Quick Links
-
-                </h5>
-
-                <ul class="list-unstyled">
-
-                    <li><a class="text-decoration-none text-light-emphasis" href="#about">About</a></li>
-
-                    <li><a class="text-decoration-none text-light-emphasis" href="#features">Features</a></li>
-
-                    <li><a class="text-decoration-none text-light-emphasis" href="#screenshots">Screenshots</a></li>
-
-                    <li><a class="text-decoration-none text-light-emphasis" href="#team">Researchers</a></li>
-
-                </ul>
-
-            </div>
-
-            <div class="col-lg-4 mb-4">
-
-                <h5>
-
-                    Project Information
-
-                </h5>
-
-                <p class="text-light-emphasis">
-
-                    Bachelor of Science in Information Technology
-
-                </p>
-
-                <p class="text-light-emphasis">
-
-                    Colegio de Montalban
-
-                </p>
-
-                <p class="text-light-emphasis">
-
-                    Capstone Project 2026
-
-                </p>
-
-            </div>
-
+    <section class="team-section section-space" id="team">
+      <div class="container">
+        <div class="section-heading row align-items-end g-4">
+          <div class="col-lg-7"><div class="eyebrow"><span class="eyebrow-line"></span> THE PEOPLE BEHIND THE PROJECT</div><h2>Built through<br><span>research and collaboration.</span></h2></div>
+          <div class="col-lg-5"><p class="section-intro">Developed by Bachelor of Science in Information Technology students of Colegio de Montalban.</p></div>
         </div>
-
-        <hr>
-
-        <div class="text-center">
-
-            <small class="text-light-emphasis">
-
-                © 2026 Clinic Monitoring System. All Rights Reserved.
-
-            </small>
-
+        <div class="team-grid">
+          <article class="team-member"><img src="images/jp.png" alt="John Paul C. Santos"><div class="team-meta"><span>LEAD DEVELOPER</span><h3>John Paul C. Santos</h3><p>System analysis, backend development, IoT integration, database implementation, and software architecture.</p></div></article>
+          <article class="team-member"><img src="images/vherl.png" alt="Vherlie S. Inojales"><div class="team-meta"><span>PROJECT LEADER</span><h3>Vherlie S. Inojales</h3><p>Project coordination, documentation, requirements gathering, testing, and project management.</p></div></article>
+          <article class="team-member"><img src="images/justine.png" alt="Justine Hernandez"><div class="team-meta"><span>RESEARCHER</span><h3>Justine Hernandez</h3><p>System documentation, requirements gathering, software validation, and research development.</p></div></article>
+          <article class="team-member"><img src="images/ronel.png" alt="Ronel Raya"><div class="team-meta"><span>RESEARCHER</span><h3>Ronel Raya</h3><p>Documentation, quality assurance, software testing, and project evaluation.</p></div></article>
         </div>
+      </div>
+    </section>
 
-    </div>
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> PROJECT INFORMATION</div><h2>Designed for better<br><span>campus healthcare.</span></h2><p>Clinic Monitoring System<br>Colegio de Montalban · Rodriguez, Rizal, Philippines</p></div>
+          <div class="contact-side"><span class="contact-icon"><i class="bi bi-mortarboard"></i></span><b>Bachelor of Science in Information Technology</b><small>CAPSTONE PROJECT · 2026</small><a href="#top">Back to top <i class="bi bi-arrow-up-right"></i></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-</footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand-lockup footer-brand" href="#top"><span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span><span class="brand-copy"><strong>CDM <em>CLINIC</em></strong><small>MONITORING SYSTEM</small></span></a><p>Connected campus healthcare, built for Colegio de Montalban.</p><span>© 2026 CDM Clinic Monitoring System</span></div>
+  </footer>
 
-<script src="js/script.js"></script>
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const nav = document.getElementById('siteNav');
+    const updateNav = () => nav.classList.toggle('nav-scrolled', window.scrollY > 24);
+    updateNav();
+    window.addEventListener('scroll', updateNav, { passive: true });
+    document.querySelectorAll('#mainNav .nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        const menu = document.getElementById('mainNav');
+        if (menu.classList.contains('show')) bootstrap.Collapse.getOrCreateInstance(menu).hide();
+      });
+    });
 
-<script>
-AOS.init({
-    duration:800,
-    once:true,
-    offset:80
-});
-</script>
+/* ==========================================
+   SCROLL REVEAL ANIMATION
+========================================== */
+
+const revealElements = document.querySelectorAll(`
+    .section-heading,
+    .ecosystem-card,
+    .ecosystem-note,
+    .capability-card,
+    .workflow-step,
+    .platform-showcase,
+    .oneserve-panel,
+    .technology-item,
+    .team-member,
+    .contact-panel
+`);
+
+if (
+    "IntersectionObserver" in window &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+) {
+    revealElements.forEach((element, index) => {
+        element.classList.add("js-reveal");
+
+        element.style.setProperty(
+            "--reveal-delay",
+            `${(index % 3) * 120}ms`
+        );
+    });
+
+    const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        {
+            threshold: 0.12,
+            rootMargin: "0px 0px -40px 0px"
+        }
+    );
+
+    revealElements.forEach(element => {
+        revealObserver.observe(element);
+    });
+}
+  </script>
 </body>
-
-<!-- lol -->
 </html>
